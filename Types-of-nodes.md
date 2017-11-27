@@ -7,7 +7,7 @@ There can be three types of nodes on the network:
 
 # Staking node
 
-Staking node has a wallet attacked to it. It is a full node. It maintains a list of connected peer nodes. On successful creation of a block, it will get staking rewards to its connected wallet.
+Staking node has a wallet attached to it. It is a full node. It maintains a list of connected peer nodes. On successful creation of a block, it will get staking rewards to its connected wallet.
 
 # Wallet node
 

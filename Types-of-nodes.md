@@ -19,4 +19,4 @@ This is a light weight node. It does not need a connected wallet. It is usually 
 
 # Ultra light weight wallet
 
-This is not a node per-see. It connects to a server that runs a node to perform transaction and check balance.
+This is not a node per-see. It connects to a server that runs a node to perform transaction and check balance. This is very helpful because a **Wallet node** has to have the whole blockchain history downloaded to function as a Wallet.

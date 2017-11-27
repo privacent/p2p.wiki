@@ -3,7 +3,7 @@ There can be three types of nodes on the network:
 1. Staking node
 2. Wallet node
 3. Watching node
-4. Ultra light weight wallet node
+4. Ultra light weight wallet
 
 # Staking node
 
@@ -17,6 +17,6 @@ This is a light weight node. It has a connected wallet. It is only used to perfo
 
 This is a light weight node. It does not need a connected wallet. It is usually used to collect, log or present information about the blockchain.
 
-# Ultra light weight wallet node 
+# Ultra light weight wallet
 
 This is not a node per-see. It connects to a server that runs a node to perform transaction and check balance.
